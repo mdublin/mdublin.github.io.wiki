@@ -52,6 +52,8 @@ Next, back over to Ionic project:
 `$ ionic cordova emulate android `
 
 
+
+
 For thorough uninstall of current Android SDK if need be:
 
 `rm -Rf /Applications/Android\ Studio.app`
