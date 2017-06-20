@@ -29,7 +29,7 @@ To avoid a range of Android SDK errors (e.g. no gradle wrapper, missing license,
 
 * Might also need to update JDK to 8.0, [got dmg here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-* (this resolved gradle wrapper issue) apparently templates directory in `~/Library/Android/sdk/tools` was missing, so I downloaded the [Android SDK tools package](https://androidsdkoffline.blogspot.com/p/android-sdk-tools.html) and just copied the entire templates directory from `tools` into the `tools` directory that was already installed at `~/Library/Android/sdk/tools`
+* (this resolved gradle wrapper issue) apparently `templates` directory in `~/Library/Android/sdk/tools` was missing, so I downloaded the [Android SDK tools package](https://androidsdkoffline.blogspot.com/p/android-sdk-tools.html) and just copied the entire `templates` directory from `tools` into the `tools` directory that was already installed at `~/Library/Android/sdk/tools`
 
 * a JS error was happening emanating from `emulator.js` in `onpoint/platforms/android/cordova/lib` on line 202 which I was able to silence by commenting out: 
 
