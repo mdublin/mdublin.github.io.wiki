@@ -53,7 +53,7 @@ respond Y to everything
 [See here for emulator configuration](https://github.com/mdublin/mdublin.github.io/wiki/ionic-emulators-config)
 
 
-**For ios build: **
+**For device ios build**
 
 `$ cd platforms/ios`
 
