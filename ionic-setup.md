@@ -30,9 +30,18 @@ ignore warning about angular-soap
 `$ gulp`
 
 
+
+
+
 **until this is added to master branch `package.json`, install [$cordovaLaunchNavigator](http://ngcordova.com/docs/plugins/launchNavigator/)**
 
 `$ cordova plugin add uk.co.workingedge.phonegap.plugin.launchnavigator`
+
+Git repo for this plugin: https://github.com/dpa99c/phonegap-launch-navigator
+
+
+
+
 
 
 
