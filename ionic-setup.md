@@ -1,3 +1,6 @@
+_Unless otherwise indicated, all commands executed from root of Ionic project._
+
+
 `$ git clone https://github.com/votesmart/onpoint.git`
 
 `$ cd onpoint/www/lib`
@@ -48,3 +51,17 @@ respond Y to everything
 
 
 [See here for emulator configuration](https://github.com/mdublin/mdublin.github.io/wiki/ionic-emulators-config)
+
+
+**For ios build: **
+
+`$ cd platforms/ios`
+
+`$ open -a Xcode onpoint.xcodeproj`
+
+In General settings for onpoint project, you'll need to change both the bundle identifier and move up the deployment target to ios 10.3 as it currently defaults to ios 9. 
+
+Make sure iPhone is connected then just run the build. 
+
+
+
