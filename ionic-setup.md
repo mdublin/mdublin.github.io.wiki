@@ -25,11 +25,13 @@ ignore warning about angular-soap
 `$ npm install -g cordova `
 
 `$ gulp`
-*
+
+
 **until this is added to master branch:**
 
 `$ cordova plugin add uk.co.workingedge.phonegap.plugin.launchnavigator`
-*
+
+
 
 `$ ionic cordova add platform ios`
 
