@@ -40,7 +40,7 @@ and replacing with:
    `var num = target.match(/\d+/)[0];`
 
 
-NOW, in order to run the emulator, you have to actually start a virtual device in Android Studio first:
+NOW, in order to run the emulator smoothly (e.g. native map app/GPS will load but seems to stall unless you already have Android Studio open and running before you call the emulator from ionic), you have to actually start a virtual device in Android Studio first:
 
 1. Create a project.
 2. Open project and click AVD Manager button inside project to open virtual device manager.
