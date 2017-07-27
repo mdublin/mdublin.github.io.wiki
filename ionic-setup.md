@@ -1,6 +1,6 @@
 **IF YOU NEED TO RECREATE WORKING LOCAL REPO CURRENTLY YOU HAVE TO:**
 
-1. start new ionic project in a directory also called onpoint
+1. start new ionic project (call it onpoint) in a directory where the actual onpoint git directory is not located
 2. make sure to use Ionic v1 flag when starting: ```$ ionic start onpoint --type ionic1```
 3. cd into this new project, then pull down the actual onpoint repo:
 
