@@ -1,3 +1,24 @@
+**IF YOU NEED TO RECREATE WORKING LOCAL REPO CURRENTLY YOU HAVE TO:**
+
+1. start new ionic project in a directory also called onpoint
+2. make sure to use Ionic v1 flag when starting: ```$ ionic start onpoint --type ionic1```
+3. cd into this new project, then pull down the actual onpoint repo:
+
+`$ git init`
+
+`$ git remote add origin https://github.com/votesmart/onpoint.git`
+
+`$ git fetch --all`
+
+`$ git reset --hard origin/master`
+
+A major issue seen recently, if you do updates and don't keep track, is potentially different versions of Ionic that are install globally vs locally in the project/repo directory.
+
+right now, current global version is 3.6.0 so you have to update the ```package.json``` to that version as well, so you don't get any errors regarding node_modules not found, etc, when running ```ionic```
+
+
+
+
 _Unless otherwise indicated, all commands executed from root of Ionic project._
 
 
