@@ -1,4 +1,4 @@
-9/11/2017:
+**9/11/2017:**
 
 kept seeing a clang compiler error related to duplicate symbols for architecture x86_64 during ```ionic cordova build ios``` and it would not build in Xocde 8.3.3, failing with: 
 
@@ -32,7 +32,7 @@ Either in the reveal logger or in Terminal after executing ionic ios build, was 
         `SE,build,CONFIGURATION_BUILD_DIR=/Users/mdd/DEV/onpoint/platforms/ios/build/emulator,SHARED_PRECOMPS_DIR=/Users/mdd/DEV/onpoint/platforms/ios/build/sharedpch`
 
 
-THE FIX:
+**THE FIX:**
 
 In Xcode, selected Onpoint under Targets --->   Build Phases ----> in search field, searched for the name of the symbol file that appeared twice in stacktrace, here it was ```CDVLogger.o```
 
